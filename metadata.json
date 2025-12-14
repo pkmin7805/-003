@@ -1,0 +1,5 @@
+{
+  "name": "Farmland Usage Helper",
+  "description": "An AI-powered assistant to help users fill out the Application for Permission for Temporary Use of Farmland (농지의 타용도일시사용허가신청서).",
+  "requestFramePermissions": []
+}
